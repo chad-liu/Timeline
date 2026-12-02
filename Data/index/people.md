@@ -199,15 +199,6 @@ people:
     category: 藝術家
     note: 〈維納斯的誕生〉的畫家，梅迪奇家族的御用畫家
 
-  # 音樂家
-  - name: 克拉拉·舒曼
-    terms: [克拉拉]
-    born: 1819
-    died: 1896
-    category: 音樂家
-    note: 鋼琴家與作曲家，舒曼之妻、布拉姆斯的摯友
-    timeline: Schumann
-
   # 科學家與發明家
   - name: 哥白尼
     terms: [哥白尼]

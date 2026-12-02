@@ -13,6 +13,7 @@ places:
   - { name: 弗萊貝格, aliases: [Freiberg], lat: 50.92, lon: 13.34 }
   - { name: 希爾德布格豪森, aliases: [Hildburghausen], lat: 50.43, lon: 10.72 }
   - { name: 萊比錫, aliases: [Leipzig], lat: 51.34, lon: 12.37 }
+  - { name: 舍訥費爾德, aliases: [Schönefeld], lat: 51.36, lon: 12.42 }
   - { name: 柏林, aliases: [Berlin], lat: 52.52, lon: 13.40 }
   - { name: 舍訥貝格, aliases: [Schöneberg], lat: 52.48, lon: 13.35 }
   - { name: 漢堡, aliases: [Hamburg], lat: 53.55, lon: 9.99 }
@@ -183,6 +184,10 @@ places:
   - { name: 卡利什捷, aliases: [Kaliště, 卡利什特], lat: 49.59, lon: 15.30 }
   - { name: 布達佩斯, aliases: [Budapest, 佩斯, 布達, Pest], lat: 47.50, lon: 19.04 }
   - { name: 納吉聖米克洛什, aliases: [Nagyszentmiklós], lat: 46.07, lon: 20.63 }
+  - { name: 凱奇凱梅特, aliases: [Kecskemét], lat: 46.91, lon: 19.69 }
+  - { name: 索布, aliases: [Szob], lat: 47.82, lon: 18.86 }
+  - { name: 加蘭塔, aliases: [Galánta], lat: 48.19, lon: 17.73 }
+  - { name: 特爾納瓦, aliases: [Trnava, 納吉松巴特, Nagyszombat], lat: 48.38, lon: 17.59 }
   - { name: 華沙, aliases: [Warsaw, Warszawa], lat: 52.23, lon: 21.01 }
   - { name: 熱拉佐瓦沃拉, aliases: [Żelazowa Wola], lat: 52.26, lon: 20.31 }
   - { name: 康尼希察, aliases: [Konjšica], lat: 46.07, lon: 14.97 }
