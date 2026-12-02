@@ -4,6 +4,7 @@ category: 藝術家
 tags: [威尼斯畫派]
 related:
   - 喬久內生平大事記: https://chad-liu.github.io/books/html/9-2.藝術家/喬久內(約1477~1510，Giorgio Barbarelli da Castelfranco).html
+  - 喬久內所有藝術作品（WikiArt）: "https://www.wikiart.org/zh/qiao-er-qiao-nei/all-works#!#filterName:all-paintings-chronologically,resultType:masonry"
 born: 1477
 died: 1510
 aliases: [喬爾喬內]

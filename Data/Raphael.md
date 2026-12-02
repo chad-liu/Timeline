@@ -6,6 +6,7 @@ related:
   - 拉斐爾生平大事記: https://chad-liu.github.io/books/html/9-2.藝術家/拉斐爾(1483~1520，Raphael Sanzio).html
   - 拉斐爾作品列表: https://chad-liu.github.io/books/html/9-2-1.作品列表/拉斐爾作品列表.html
   - 拉斐爾雅典學院: https://chad-liu.github.io/books/html/9-3.藝術史/1511-拉斐爾雅典學院.html
+  - 拉斐爾所有藝術作品（WikiArt）: "https://www.wikiart.org/zh/la-fei-er/all-works#!#filterName:all-paintings-chronologically,resultType:masonry"
 born: 1483-04-06
 died: 1520-04-06
 notNames: [拉斐爾前派]

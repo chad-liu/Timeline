@@ -9,6 +9,7 @@ related:
   - 達文西作品列表: https://chad-liu.github.io/books/html/9-2-1.作品列表/達文西作品列表.html
   - 達文西最後的晚餐: https://chad-liu.github.io/books/html/9-3.藝術史/1498-達文西最後的晚餐.html
   - 蒙娜麗莎: https://chad-liu.github.io/books/html/9-3.藝術史/1503-蒙娜麗莎.html
+  - 達文西所有藝術作品（WikiArt）: "https://www.wikiart.org/zh/lie-ao-na-duo-da-fen-qi/all-works#!#filterName:all-paintings-chronologically,resultType:masonry"
 born: 1452-04-15
 died: 1519-05-02
 aliases: [李奧納多·達文西]

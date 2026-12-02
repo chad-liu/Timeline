@@ -7,6 +7,7 @@ related:
   - 米開朗基羅作品列表: https://chad-liu.github.io/books/html/9-2-1.作品列表/米開朗基羅作品列表.html
   - 米開朗基羅西斯汀天頂: https://chad-liu.github.io/books/html/9-3.藝術史/1508-米開朗基羅西斯汀天頂.html
   - 米開朗基羅最後的審判: https://chad-liu.github.io/books/html/9-3.藝術史/1541-米開朗基羅最後的審判.html
+  - 米開朗基羅所有藝術作品（WikiArt）: "https://www.wikiart.org/zh/mi-kai-lang-ji-luo/all-works#!#filterName:all-paintings-chronologically,resultType:masonry"
 born: 1475-03-06
 died: 1564-02-18
 color: "#c92a2a"
