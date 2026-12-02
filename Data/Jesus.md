@@ -1,7 +1,7 @@
 ---
 title: 耶穌基督生平
 category: 思想家
-tags: [基督教]
+tags: [宗教]
 see: [Muhammad, Europe, Renaissance, Leonardo, Bach]
 related:
   - 耶穌基督(約前4~30): https://chad-liu.github.io/books/html/2-6.西方宗教/耶穌基督(約前4~30).html

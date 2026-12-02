@@ -1,7 +1,7 @@
 ---
 title: 釋迦牟尼佛生平
 category: 思想家
-tags: [佛教]
+tags: [宗教]
 see: [Xuanzang, SilkRoad]
 related:
   - 釋迦牟尼佛生平大事記: https://chad-liu.github.io/books/html/2-7.佛教/佛前印度/釋迦牟尼佛生平大事記.html
